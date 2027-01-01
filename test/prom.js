@@ -3,7 +3,7 @@
   let metrics;
 
   try {
-    const response = await fetch('http://localhost:8000/metrics');
+    const response = await fetch('http://localhost:8080/metrics');
     metrics = await response.json();
   } catch (err) {
     throw new Error(`Не удалось достать json метрики: ${err}`);

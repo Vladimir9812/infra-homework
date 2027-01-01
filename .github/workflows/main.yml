@@ -24,7 +24,6 @@ jobs:
           node-version: 22
           cache: 'yarn'
 
-      - run: yarn install --immutable
       - run: yarn build
 
   linters:
@@ -37,7 +36,6 @@ jobs:
           node-version: 22
           cache: 'yarn'
 
-      - run: yarn install --immutable
       - run: yarn linters
 
   deploy:
@@ -50,7 +48,6 @@ jobs:
           node-version: 22
           cache: 'yarn'
 
-      - run: yarn install --immutable
       - run: yarn deploy
 
 concurrency:

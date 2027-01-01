@@ -31,3 +31,7 @@
 Для запуска там использован docker-compose, добавьте сервис с нодой в `docker-compose.yaml` и укажите [links](https://docs.docker.com/compose/how-tos/networking/#link-containers) (контейнер с нодой надо указать в links для prometheus).
 
 Для отображения метрик в grafana можно взять [готовый датасет](https://grafana.com/grafana/dashboards/22603-express-js-node-application-application-performance-dashboard/).
+
+-----------
+
+✅ Сделано
